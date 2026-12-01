@@ -164,5 +164,18 @@ var dailyKingdoms = [
         expansions: ["intrigue", "empires"],
         landscapes: ["Salt the Earth", "Ritual"],
         cards: ["Royal Blacksmith", "Catapult / Rocks", "Shanty Town", "Steward", "Baron", "Conspirator", "Temple", "Replace", "Upgrade", "Wild Hunt"]
+    },
+    {
+        name: "Nov 30, 2026 Daily",
+        date: "2026-11-30",
+        expansions: ["cornguilds", "base"],
+        cards: ["Harbinger", "Merchant", "Gardens", "Militia", "Remake", "Remodel", "Throne Room", "Bandit", "Council Room", "Hunting Party"],
+    },
+    {
+        name: "Dec 1, 2026 Daily",
+        date: "2026-12-01",
+        expansions: ["nocturne"],
+        cards: ["Faithful Hound", "Guardian", "Bard", "Necromancer", "Shepherd", "Cobbler", "Pooka", "Sacred Grove", "Tragic Hero", "Vampire"],
+        extras: ["Boons", "Hexes"]
     }
 ];
