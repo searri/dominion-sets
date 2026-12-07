@@ -177,5 +177,18 @@ var dailyKingdoms = [
         expansions: ["nocturne"],
         cards: ["Faithful Hound", "Guardian", "Bard", "Necromancer", "Shepherd", "Cobbler", "Pooka", "Sacred Grove", "Tragic Hero", "Vampire"],
         extras: ["Boons", "Hexes"]
+    },
+    {
+        name: "Dec 4, 2026 Daily",
+        date: "2026-12-04",
+        expansions: ["nocturne", "darkages", "intrigue"],
+        extras: ["Shelters", "Boons", "Hexes"],
+        cards: ["Pixie", "Leprechaun", "Sage", "Conclave", "Procession", "Band of Misfits", "Courtier", "Graverobber", "Sacred Grove", "Vampire"]
+    },
+    {
+        name: "Dec 2, 2026 Daily",
+        date: "2026-12-02",
+        expansions: ["seaside", "cornguilds"],
+        cards: ["Lighthouse", "Fishing Village", "Lookout", "Menagerie", "Tide Pools", "Treasure Map", "Bazaar", "Hunting Party", "Jester", "Pirate"]
     }
 ];
