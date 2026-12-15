@@ -190,5 +190,25 @@ var dailyKingdoms = [
         date: "2026-12-02",
         expansions: ["seaside", "cornguilds"],
         cards: ["Lighthouse", "Fishing Village", "Lookout", "Menagerie", "Tide Pools", "Treasure Map", "Bazaar", "Hunting Party", "Jester", "Pirate"]
+    },
+    {
+        name: "Dec 8, 2026 Daily",
+        date: "2026-12-08",
+        expansions: ["darkages"],
+        cards: ["Poor House", "Market Square", "Sage", "Feodum", "Fortress", "Marauder", "Wandering Minstrel", "Band of Misfits", "Catacombs", "Junk Dealer"],
+        extras: ["Shelters", "Spoils", "Ruins"]
+    },
+    {
+        name: "Dec 14, 2026 Daily",
+        date: "2026-12-14",
+        expansions: ["base", "darkages"],
+        cards: ["Squire", "Vagrant", "Hermit", "Sage", "Gardens", "Band of Misfits", "Catacombs", "Counterfeit", "Mystic", "Sentry"],
+        extras: ["Shelters"]
+    },
+    {
+        name: "Dec 15, 2026 Daily",
+        date: "2026-12-15",
+        expansions: ["seaside"],
+        cards: ["Haven", "Lookout", "Warehouse", "Blockade", "Cutpurse", "Island", "Treasure Map", "Merchant Ship", "Sea Witch", "Wharf"]
     }
 ];
