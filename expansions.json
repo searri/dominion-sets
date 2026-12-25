@@ -12,7 +12,7 @@
   "nocturne": true,
   "renaissance": false,
   "menagerie": false,
-  "allies": false,
+  "allies": true,
   "plunder": false,
   "risingsun": false
 }
