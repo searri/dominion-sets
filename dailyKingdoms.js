@@ -216,7 +216,8 @@ var dailyKingdoms = [
         date: "2026-12-23",
         expansions: ["darkages", "cornguilds"],
         cards: ["Market Square", "Ironmonger", "Scavenger", "Bandit Camp", "Counterfeit", "Ferryman", "Hunting Party", "Pillage", "Altar", "Hunting Grounds"],
-        extras: ["Shelters", "Ferryman: Sage"]
+        extras: ["Shelters", "Ferryman: Sage"],
+        ferryman: "Sage"
     },
     {
         name: "Dec 21, 2026 Daily",
