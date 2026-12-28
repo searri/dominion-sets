@@ -281,62 +281,71 @@ var kingdoms = [
     {
         name: "Rags to Riches",
         cards: ["Squire", "Market Square", "Sage", "Storeroom", "Armory", "Wandering Minstrel", "Band of Misfits", "Catacombs", "Junk Dealer", "Pillage"],
-        extras: ["Shelters", "Spoils"],
-        expansions: ["darkages"]
+        extras: ["Spoils"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Party Time",
         cards: ["Vagrant", "Hermit", "Sage", "Death Cart", "Procession", "Rats", "Counterfeit", "Graverobber", "Mystic", "Hunting Grounds"],
-        extras: ["Madman", "Ruins", "Shelters"],
-        expansions: ["darkages"]
+        extras: ["Madman", "Ruins"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Marching Band",
         cards: ["Poor House", "Squire", "Vagrant", "Hermit", "Urchin", "Ironmonger", "Marauder", "Band of Misfits", "Count", "Hunting Grounds"],
-        extras: ["Madman", "Mercenary", "Ruins", "Shelters", "Spoils"],
-        expansions: ["darkages"]
+        extras: ["Madman", "Mercenary", "Ruins", "Spoils"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Warzone",
         cards: ["Beggar", "Forager", "Feodum", "Fortress", "Bandit Camp", "Catacombs", "Cultist", "Knights", "Pillage", "Altar"],
-        extras: ["Ruins", "Shelters", "Spoils"],
-        expansions: ["darkages"]
+        extras: ["Ruins", "Spoils"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Drinking the Punch",
         cards: ["Poor House", "Squire", "Storeroom", "Urchin", "Procession", "Wandering Minstrel", "Cultist", "Junk Dealer", "Rogue", "Altar"],
-        extras: ["Mercenary", "Ruins", "Shelters"],
-        expansions: ["darkages"]
+        extras: ["Mercenary", "Ruins"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Lurching Forward",
         cards: ["Poor House", "Vagrant", "Forager", "Urchin", "Armory", "Fortress", "Bandit Camp", "Count", "Counterfeit", "Mystic"],
-        extras: ["Mercenary", "Shelters", "Spoils"],
-        expansions: ["darkages"]
+        extras: ["Mercenary", "Spoils"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Rise to the Challenge",
         cards: ["Beggar", "Market Square", "Sage", "Ironmonger", "Wandering Minstrel", "Bandit Camp", "Count", "Knights", "Rebuild", "Hunting Grounds"],
-        extras: ["Shelters", "Spoils"],
-        expansions: ["darkages"]
+        extras: ["Spoils"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Crazytown",
         cards: ["Forager", "Hermit", "Storeroom", "Armory", "Feodum", "Fortress", "Marauder", "Graverobber", "Pillage", "Altar"],
-        extras: ["Madman", "Ruins", "Shelters", "Spoils"],
-        expansions: ["darkages"]
+        extras: ["Madman", "Ruins", "Spoils"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "High Five",
         cards: ["Squire", "Storeroom", "Death Cart", "Fortress", "Procession", "Bandit Camp", "Catacombs", "Graverobber", "Junk Dealer", "Mystic"],
-        extras: ["Ruins", "Shelters", "Spoils"],
-        expansions: ["darkages"]
+        extras: ["Ruins", "Spoils"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Pest Control",
         cards: ["Poor House", "Squire", "Sage", "Feodum", "Rats", "Wandering Minstrel", "Band of Misfits", "Graverobber", "Knights", "Hunting Grounds"],
-        extras: ["Shelters"],
-        expansions: ["darkages"]
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Basic Standards",
