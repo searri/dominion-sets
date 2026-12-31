@@ -224,5 +224,12 @@ var dailyKingdoms = [
         date: "2026-12-21",
         expansions: ["base", "cornguilds"],
         cards: ["Candlestick Maker", "Vassal", "Bureaucrat", "Gardens", "Smithy", "Throne Room", "Laboratory", "Butcher", "Sentry", "Artisan"]
+    },
+    {
+        name: "Dec 28, 2026 Daily",
+        date: "2026-12-28",
+        expansions: ["base", "darkages"],
+        shelters: true,
+        cards: ["Cellar", "Storeroom", "Vassal", "Gardens", "Remodel", "Scavenger", "Band of Misfits", "Counterfeit", "Knights", "Artisan"]
     }
 ];
