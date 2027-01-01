@@ -231,5 +231,13 @@ var dailyKingdoms = [
         expansions: ["base", "darkages"],
         shelters: true,
         cards: ["Cellar", "Storeroom", "Vassal", "Gardens", "Remodel", "Scavenger", "Band of Misfits", "Counterfeit", "Knights", "Artisan"]
+    },
+    {
+        name: "Dec 29, 2026 Daily",
+        date: "2026-12-29",
+        expansions: ["darkages"],
+        shelters: true,
+        extras: ["Ruins", "Spoils"],
+        cards: ["Poor House", "Squire", "Forager", "Storeroom", "Death Cart", "Count", "Graverobber", "Pillage", "Altar", "Hunting Grounds"]
     }
 ];
