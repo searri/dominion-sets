@@ -3,8 +3,9 @@ var dailyKingdoms = [
         name: "Aug 4, 2026 Daily",
         date: "2026-08-04",
         cards: ["Poor House", "Forager", "Armory", "Feodum", "Scavenger", "Bandit Camp", "Count", "Graverobber", "Knights", "Pillage"],
-        extras: ["Spoils", "Shelters"],
-        expansions: ["darkages"]
+        extras: ["Spoils"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Aug 17, 2026 Daily",
@@ -37,8 +38,9 @@ var dailyKingdoms = [
         name: "Sep 11, 2026 Daily",
         date: "2026-09-11",
         cards: ["Squire", "Sage", "Conspirator", "Bandit Camp", "Catacombs", "Counterfeit", "Minion", "Mystic", "Patrol", "Harem"],
-        extras: ["Spoils", "Shelters"],
-        expansions: ["intrigue", "darkages"]
+        extras: ["Spoils"],
+        expansions: ["intrigue", "darkages"],
+        shelters: true
     },
     {
         name: "Sep 14, 2026 Daily",
@@ -65,7 +67,7 @@ var dailyKingdoms = [
         date: "2026-09-22",
         cards: ["Beggar", "Hermit", "Armory", "Procession", "Scavenger", "Wandering Minstrel", "Mystic", "Rogue", "Altar", "Hunting Grounds"],
         expansions: ["darkages"],
-        extras: ["Shelters", "Madman"]
+        extras: ["Madman"]
     },
     {
         name: "Sep 16, 2026 Daily",
@@ -102,8 +104,9 @@ var dailyKingdoms = [
         name: "Oct 13, 2026 Daily",
         date: "2026-10-13",
         cards: ["Poor House", "Vagrant", "Forager", "Hermit", "Market Square", "Death Cart", "Bandit Camp", "Knights", "Rogue", "Hunting Grounds"],
-        extras: ["Shelters", "Spoils", "Madman"],
-        expansions: ["darkages"]
+        extras: ["Spoils", "Madman"],
+        expansions: ["darkages"],
+        shelters: true
     },
     {
         name: "Oct 16, 2026 Daily",
@@ -182,7 +185,8 @@ var dailyKingdoms = [
         name: "Dec 4, 2026 Daily",
         date: "2026-12-04",
         expansions: ["nocturne", "darkages", "intrigue"],
-        extras: ["Shelters", "Boons", "Hexes"],
+        extras: ["Boons", "Hexes"],
+        shelters: true,
         cards: ["Pixie", "Leprechaun", "Sage", "Conclave", "Procession", "Band of Misfits", "Courtier", "Graverobber", "Sacred Grove", "Vampire"]
     },
     {
@@ -196,14 +200,15 @@ var dailyKingdoms = [
         date: "2026-12-08",
         expansions: ["darkages"],
         cards: ["Poor House", "Market Square", "Sage", "Feodum", "Fortress", "Marauder", "Wandering Minstrel", "Band of Misfits", "Catacombs", "Junk Dealer"],
-        extras: ["Shelters", "Spoils", "Ruins"]
+        extras: ["Spoils", "Ruins"],
+        shelters: true
     },
     {
         name: "Dec 14, 2026 Daily",
         date: "2026-12-14",
         expansions: ["base", "darkages"],
         cards: ["Squire", "Vagrant", "Hermit", "Sage", "Gardens", "Band of Misfits", "Catacombs", "Counterfeit", "Mystic", "Sentry"],
-        extras: ["Shelters"]
+        shelters: true
     },
     {
         name: "Dec 15, 2026 Daily",
@@ -216,7 +221,7 @@ var dailyKingdoms = [
         date: "2026-12-23",
         expansions: ["darkages", "cornguilds"],
         cards: ["Market Square", "Ironmonger", "Scavenger", "Bandit Camp", "Counterfeit", "Ferryman", "Hunting Party", "Pillage", "Altar", "Hunting Grounds"],
-        extras: ["Shelters"],
+        shelters: true,
         ferryman: "Sage"
     },
     {
